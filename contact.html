@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="style1.css">
+    <title>Contact Us</title>
+</head>
+<body>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="container">
+        <h1 style="text-align: center;">Get in Touch</h1>
+        <p style="text-align: center; margin-bottom: 30px;">Have questions about our technology? Send us a message below.</p>
+        
+        <form name="contactForm" class="contact-section" onsubmit="return validateForm()">
+            <input type="text" name="name" placeholder="Full Name">
+            <input type="email" name="email" placeholder="Email Address">
+            <textarea name="message" rows="5" placeholder="Your Message"></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </div>
+
+    <script>
+        function validateForm() {
+            let name = document.forms["contactForm"]["name"].value;
+            let email = document.forms["contactForm"]["email"].value;
+
+            if (name == "" || email == "") {
+                alert("Please fill in both your Name and Email!"); [cite: 23, 53]
+                return false;
+            }
+            alert("Thank you! Your message has been sent.");
+            return true;
+        }
+    </script>
+</body>
+</html>
